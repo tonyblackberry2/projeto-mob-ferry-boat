@@ -1,0 +1,14 @@
+{
+  "name": "sia-gf-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "setup:backend": "cd backend-sia-gf && if exist .env (echo .env already exists) else (copy .env.model .env) && npm install",
+    "setup:mobile": "cd frontend-mobile && npm install",
+    "setup:admin": "cd frontend-admin && npm install",
+    "start:backend": "cd backend-sia-gf && npm run start:dev",
+    "start:mobile": "cd frontend-mobile && npx expo start --non-interactive",
+    "start:admin": "cd frontend-admin && npm run dev",
+    "start:all": "npm run start:backend & npm run start:mobile"
+  }
+}
